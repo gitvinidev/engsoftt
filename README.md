@@ -1,5 +1,7 @@
 # Engenharia de Software
 
-#Comandos git:
+# Comandos git:
 
-#Branch:
+# Branch:
+
+# .gitignore
