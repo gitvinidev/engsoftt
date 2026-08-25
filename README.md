@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Engenharia de Software
 
 # Comandos git:
@@ -7,3 +8,8 @@
 # .gitignore
 
 Alterando texto na branch errada...
+=======
+# engsoftt
+
+#Comandos git.
+>>>>>>> origin/main
